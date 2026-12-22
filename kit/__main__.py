@@ -1,4 +1,4 @@
-"""Kit sete-cofres (INEMA) — os 7 projetos abertos de privacidade, conferidos no seu computador.
+"""Kit sete-cofres (ARCKHÉ AI) — os 7 projetos abertos de privacidade, conferidos no seu computador.
 
   python3 -m kit lista                               os 7: o que protege, o limite, o que entregam à polícia
   python3 -m kit escolher <situacao>                 qual usar no seu caso (notebook, espiao, conversa, arquivo, wifi, celular, fonte)

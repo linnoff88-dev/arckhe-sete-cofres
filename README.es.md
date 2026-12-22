@@ -1,6 +1,6 @@
 # sete-cofres — los 7 repositorios de GitHub que el FBI quisiera poder prohibir
 
-[![Siete bóvedas — 7 repositorios de GitHub que el FBI quisiera poder prohibir](guia/assets/banner-es.jpg)](https://inematds.github.io/sete-cofres/guia/es/)
+[![Siete bóvedas — 7 repositorios de GitHub que el FBI quisiera poder prohibir](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sete-cofres/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ kit, necesitas Python 3.
 
 ## 📖 Guía de uso
 
-Guía completa (página de inicio + instrucciones paso a paso): **https://inematds.github.io/sete-cofres/guia/es/**
+Guía completa (página de inicio + instrucciones paso a paso): **https://linnoff88-dev.github.io/arckhe-sete-cofres/guia/es/**
 
 ---
 
@@ -85,7 +85,7 @@ informó que Microsoft le entregó al FBI las claves de 3 laptops en un caso en 
 ## El kit (solo Python, sin instalaciones ni montajes)
 
 ```bash
-git clone https://github.com/inematds/sete-cofres && cd sete-cofres
+git clone https://github.com/linnoff88-dev/arckhe-sete-cofres && cd sete-cofres
 pip install cryptography            # solo para el comando vera
 python3 -m kit lista                # los 7: qué protegen, sus límites y qué entregan
 python3 -m kit escolher notebook    # o: espiao, conversa, arquivo, wifi, celular, fonte

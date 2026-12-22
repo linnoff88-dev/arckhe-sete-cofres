@@ -1,6 +1,6 @@
 # sete-cofres — the 7 GitHub repositories the FBI wishes it could ban
 
-[![Seven Vaults — 7 GitHub repositories the FBI wishes it could ban](guia/assets/banner-en.jpg)](https://inematds.github.io/sete-cofres/guia/en/)
+[![Seven Vaults — 7 GitHub repositories the FBI wishes it could ban](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sete-cofres/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,7 +15,7 @@ without installing anything. You can read the guide as is. To run the kit, you n
 
 ## 📖 User guide
 
-Full guide (landing page + step-by-step instructions): **https://inematds.github.io/sete-cofres/guia/en/**
+Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-sete-cofres/guia/en/**
 
 ---
 
@@ -83,7 +83,7 @@ handed over the keys for 3 laptops to the FBI in a case in Guam.
 ## The kit (Python only, with no automatic installation or mounting)
 
 ```bash
-git clone https://github.com/inematds/sete-cofres && cd sete-cofres
+git clone https://github.com/linnoff88-dev/arckhe-sete-cofres && cd sete-cofres
 pip install cryptography            # only for the vera command
 python3 -m kit lista                # all 7: what they protect, their limits, what they hand over
 python3 -m kit escolher notebook    # or: espiao, conversa, arquivo, wifi, celular, fonte
